@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window pin",
+    "description": "Adds a window-pin switch on the Plugins page that you can turn on or off at any time. While enabled, a background helper sits in the tray: press Ctrl+Alt+T to pin or unpin the active window, or press Ctrl+Alt+P and click any window to pin or unpin it. Disabling the plugin stops the helper and restores the windows it pinned. Shortcuts are global on this computer only and nothing leaves this machine."
+  }
+}
